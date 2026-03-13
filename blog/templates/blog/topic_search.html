@@ -1,0 +1,11 @@
+<h1>Search Topics</h1>
+<form method="get">
+<input type="text" name="q" placeholder="Search topics">
+<button type="submit">Search</button>
+</form>
+<ul>
+{% for topic in topics %}
+<li><a href="/topic/{{ topic.TopicID }}/">{{ topic.TopicName }}</a></li>
+{% endfor %}
+</ul>
+<a href="/">Back to all topics</a>

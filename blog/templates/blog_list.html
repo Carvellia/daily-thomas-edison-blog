@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Daily Thomas Edison Blog</title>
+</head>
+
+<body>
+
+<form method="GET">
+<input type="text" name="q" placeholder="Search topics">
+<button type="submit">Search</button>
+</form>
+
+<hr>
+
+<h1>Daily Thomas Edison Blog Topics</h1>
+
+{% for topic in topics %}
+<h2>{{ topic.TopicName }}</h2>
+<p>{{ topic.TopicDescription }}</p>
+<p><b>Published:</b> {{ topic.TopicPublishingDate }}</p>
+<hr>
+{% endfor %}
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+<h1>Daily Thomas Edison Blog Topics</h1>
+<form method="get" action="/search/">
+<input type="text" name="q" placeholder="Search topics">
+<button type="submit">Search</button>
+</form>
+{% for topic in topics %}
+<hr>
+<h2><a href="/topic/{{ topic.TopicID }}/">{{ topic.TopicName }}</a></h2>
+<p>{{ topic.TopicDescription }}</p>
+<p><b>Published:</b> {{ topic.TopicPublishingDate }}</p>
+{% endfor %}

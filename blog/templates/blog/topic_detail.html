@@ -1,0 +1,10 @@
+<h1>{{ topic.TopicName }}</h1>
+<p>{{ topic.TopicPublishingDate }}</p>
+<p>{{ topic.TopicDescription }}</p>
+<h2>Comments</h2>
+<ul>
+{% for comment in comments %}
+<li><b>{{ comment.CommenterName }}</b>: {{ comment.CommentText }}</li>
+{% endfor %}
+</ul>
+<a href="/">Back to all topics</a>
